@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+.leaflet-container {
+  height: 400px;
+  width: 100%;
+  border-radius: 16px;
+}
